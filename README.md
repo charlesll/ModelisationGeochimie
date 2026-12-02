@@ -2,7 +2,7 @@
 
 Material for the course Modélisation en Géochimie
 
-November 2024 > !!! Course is ongoing, not all the material is online at the moment !!!
+November 2026 > !!! Course is ongoing, not all the material is online at the moment !!!
 
 # Dependencies
 
@@ -12,11 +12,9 @@ In term of libraries, we will need:
 - matplotlib
 - scipy
 - numpy
-- pandas
-- emcee
 - pymc
-- corner
-- uncertainties
+- gvar
+- lsqfit
 
 Install that on your computer with this command in the terminal (Linux/MacOS, search Google for Windows as I don't know this OS):
 

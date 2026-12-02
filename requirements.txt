@@ -1,8 +1,6 @@
 matplotlib
 scipy
 numpy==1.25.2
-pandas
-uncertainties
-corner
+gvar
+lsqfit
 pymc
-emcee

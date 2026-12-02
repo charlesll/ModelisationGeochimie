@@ -7,7 +7,6 @@ You will be able, at the end of this course, to :
 - even fit a curve with associated errors !
 - say that MCMC does not refer to something potentially harmful, except for your old laptop
 - propagate errors.
-- fit the diffusion of Al$^{3+}$ in olivine. or the CO2 versus time curve, or viscosity data. Or any geochemical data with a model (at least, find the necessary information to do so)
 
 # Tools
 
@@ -16,12 +15,12 @@ You will be able, at the end of this course, to :
 
 # Work case
 
-We will focus on one working case: fitting a diffusion profile in olivine, to find the concentration at the rim and the diffusion coefficient of the diffusing element. We will generate synthetic data, and ultimately apply what we learn on real data.
+We will focus on one working case: find mixing coefficients from Sr and Nd isotopic measurements, from a mixture of gneiss and basalts.. We will use synthetic data.
 
 # Timing
 
-- First class : problem introduction, start with curve_fit
-- Second class : more on objective functions and error propagation
+- First class : problem introduction, start with minimize()
+- Second class : errors and their propagation
 - Last class : MCMC introduction, discussion
 
 # Ressources
