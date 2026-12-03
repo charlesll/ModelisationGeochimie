@@ -1,6 +1,6 @@
 matplotlib
 scipy
-numpy==1.25.2
+numpy
 gvar
 lsqfit
 pymc
