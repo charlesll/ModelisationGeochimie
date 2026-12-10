@@ -3,4 +3,4 @@ scipy
 numpy
 gvar
 lsqfit
-pymc
+numdifftools
